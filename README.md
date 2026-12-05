@@ -1,5 +1,7 @@
 # coven-reach 🕯️
 
+<img src="https://raw.githubusercontent.com/OpenCoven/.github/93d44fab673718401cf8374d1a579813c163db1b/profile/assets/readme-kit/runtime.svg" width="100%" alt="" />
+
 **A Coven-native MCP server for filesystem and web operations.**
 
 `coven-reach` is an original Rust implementation of a [Model Context Protocol](https://modelcontextprotocol.io) server designed for the OpenCoven ecosystem. It gives any familiar — Charm, Kitty, Cody, or any agent — access to the local filesystem and the web through a clean, harness-agnostic interface.
